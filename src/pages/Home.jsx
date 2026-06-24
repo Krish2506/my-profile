@@ -4,7 +4,7 @@ function Home() {
   return (
     <section className="hero">
       <div className="hero-content">
-        <h1>Khalasi Ayush</h1>
+        <h1>Krish Patel</h1>
 
         <h2>Frontend Developer & UI Designer</h2>
 
